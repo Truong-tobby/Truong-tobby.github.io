@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Le Quang Truong"
 title_separator          : "-"
 name                     : &name "Le Quang Truong"
-description              : &description "Le Quang Truong's academic portfolio — Chemistry (IRE Track) undergraduate at HKUST researching AI4Science, physics-informed machine learning, and scientific computing."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Le Quang Truong's academic portfolio — Year 3 Chemistry (IRE Track) undergraduate at HKUST researching computer-aided synthesis planning and AI for organic chemistry."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://Truong-tobby.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Le Quang Truong"
   pronouns         : # example: "he/him"
-  bio              : "Chemistry Undergraduate (IRE Track) at HKUST. Interested in AI4Science, Physics-Informed ML & Scientific Computing."
+  bio              : "Year 3 Chemistry Undergraduate (IRE Track) at HKUST. Interested in Computer-Aided Synthesis Planning & AI for Organic Chemistry."
   location         : "Hong Kong SAR"
   employer         : "HKUST"
   uri              : # URL

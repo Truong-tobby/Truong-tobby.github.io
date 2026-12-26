@@ -7,15 +7,16 @@ redirect_from:
   - /about.html
 ---
 
-Hello! I am **Le Quang Truong**, a sophomore undergraduate student from Vietnam majoring in **Chemistry (International Research Enrichment Track)** at the **Hong Kong University of Science and Technology (HKUST)**.
+Hello! I am **Le Quang Truong**, a Year 3 undergraduate student from Vietnam majoring in **Chemistry (International Research Enrichment Track)** at the **Hong Kong University of Science and Technology (HKUST)**.
 
-I am seeking a research position in **machine learning-assisted retrosynthetic pathway planning**, **AI4Science**, **physics-informed machine learning**, and **scientific computing**.
+I am seeking a research position in **computer-aided synthesis planning (CASP)**, **AI for organic chemistry**, and **machine learning-assisted retrosynthetic pathway planning**.
 
 ## Research Interests
 
-* Physics-informed machine learning and scientific machine learning for modeling complex dynamical systems
-* Automated multistep synthesis platforms
-* AI for science (AI4Science)
+* **Computer-Aided Synthesis Planning (CASP):** Machine learning-assisted retrosynthetic pathway planning and route optimization
+* **AI for Organic Chemistry:** Reaction outcome prediction, reaction condition recommendation, and molecular representation learning
+* **Automated Multistep Synthesis Platforms:** Integrating AI-driven synthesis planning with laboratory automation
+* **AI for Science (AI4Science):** Bridging organic chemistry domain knowledge with modern machine learning
 
 ## Current Research
 
